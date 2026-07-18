@@ -1,0 +1,11 @@
+node_modules/
+temporary screenshots/
+.claude/
+README.md
+SKILL.md
+SKILL вв.md
+core.py
+design_system.py
+search.py
+plugin.json
+*.pyc

@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="kz">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover" />
+<title>Ақ Босаға — әйелдер қауымдастығының порталы</title>
+<meta name="description" content="Ақ Босаға — республикалық әйелдер қоғамдық бірлестігінің цифрлық шаңырағы: мүшелік, қауым, менторлық, іс-шаралар және даму мүмкіндіктері бір платформада." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%236e1e2f'/%3E%3Ctext x='50' y='66' font-size='52' text-anchor='middle' fill='%23d9bc8c' font-family='Georgia,serif'%3EБ%3C/text%3E%3C/svg%3E" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Manrope:wght@400;500;600;700;800&display=swap&subset=cyrillic,cyrillic-ext,latin" rel="stylesheet" />
+
+<link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+<!-- ============================ HEADER ============================ -->
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="#hero" class="brand" aria-label="Ақ Босаға — басты бет">
+      <span class="brand-mark">Б</span>
+      <span>
+        <span class="brand-name">Ақ Босаға</span>
+        <span class="brand-sub">
+          <span data-lang-content="kz">Әйелдер қауымдастығы</span>
+          <span data-lang-content="ru">Женское сообщество</span>
+        </span>
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="Негізгі навигация">
+      <a href="#about"><span data-lang-content="kz">Біз туралы</span><span data-lang-content="ru">О нас</span></a>
+      <a href="#community"><span data-lang-content="kz">Қауым</span><span data-lang-content="ru">Сообщество</span></a>
+      <a href="#membership"><span data-lang-content="kz">Мүшелік</span><span data-lang-content="ru">Членство</span></a>
+      <a href="#testimonials"><span data-lang-content="kz">Пікірлер</span><span data-lang-content="ru">Отзывы</span></a>
+      <a href="#faq"><span data-lang-content="kz">Сұрақ-жауап</span><span data-lang-content="ru">Вопросы</span></a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang-switch desktop-only" role="group" aria-label="Тіл / Язык">
+        <button type="button" data-lang="kz" class="is-active">ҚАЗ</button>
+        <button type="button" data-lang="ru">РУС</button>
+      </div>
+      <div class="lang-switch mobile-lang" role="group" aria-label="Тіл / Язык">
+        <button type="button" data-lang="kz" class="is-active">ҚАЗ</button>
+        <button type="button" data-lang="ru">РУС</button>
+      </div>
+
+      <button type="button" class="hamburger" aria-expanded="false" aria-controls="mobileNav" data-i18n-attr="hamburgerOpen" aria-label="Мәзірді ашу">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============================ MOBILE NAV ============================ -->
+<nav class="mobile-nav" id="mobileNav" aria-label="Мобильді навигация">
+  <button type="button" class="mobile-nav-close" data-i18n-attr="navClose" aria-label="Жабу">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <a href="#about"><span data-lang-content="kz">Біз туралы</span><span data-lang-content="ru">О нас</span></a>
+  <a href="#community"><span data-lang-content="kz">Қауым</span><span data-lang-content="ru">Сообщество</span></a>
+  <a href="#membership"><span data-lang-content="kz">Мүшелік</span><span data-lang-content="ru">Членство</span></a>
+  <a href="#testimonials"><span data-lang-content="kz">Пікірлер</span><span data-lang-content="ru">Отзывы</span></a>
+  <a href="#gallery"><span data-lang-content="kz">Галерея</span><span data-lang-content="ru">Галерея</span></a>
+  <a href="#faq"><span data-lang-content="kz">Сұрақ-жауап</span><span data-lang-content="ru">Вопросы</span></a>
+  <a href="#join"><span data-lang-content="kz">Байланыс</span><span data-lang-content="ru">Контакты</span></a>
+  <div class="mobile-nav-cta">
+    <a href="#join" class="btn btn-gold">
+      <span data-lang-content="kz">Қауымдастыққа қосылу</span><span data-lang-content="ru">Вступить в сообщество</span>
+    </a>
+  </div>
+</nav>
+
+<main>
+<!-- ============================ HERO ============================ -->
+<section class="hero" id="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy reveal">
+      <span class="eyebrow">
+        <span data-lang-content="kz">Республикалық әйелдер қоғамдық бірлестігі</span>
+        <span data-lang-content="ru">Республиканское женское общественное объединение</span>
+      </span>
+      <h1 class="h-display h-xl">
+        <span data-lang-content="kz">Әйелдердің <em class="accent-italic">цифрлық шаңырағы</em> — Ақ Босаға</span>
+        <span data-lang-content="ru"><em class="accent-italic">Цифровой дом</em> для женщин — Ақ Босаға</span>
+      </h1>
+      <p class="lede" style="margin-top:1.25rem">
+        <span data-lang-content="kz">Тіркелу, қауымдастыру, менторлық, іс-шаралар және қаржы — бәрі бір платформада. Босағамызды аттаған әр әйел өз ісіне серіктес, дауысына құрмет және дамуға жол табады.</span>
+        <span data-lang-content="ru">Регистрация, сообщество, наставничество, мероприятия и финансы — всё в одной платформе. Каждая женщина находит здесь опору для дела, уважение к своему голосу и путь к развитию.</span>
+      </p>
+
+      <div class="hero-badges">
+        <span class="hero-badge"><span class="dot"></span><span data-lang-content="kz">Тегін тіркелу — 60 секунд</span><span data-lang-content="ru">Бесплатная регистрация — 60 секунд</span></span>
+        <span class="hero-badge"><span class="dot"></span><span data-lang-content="kz">Kaspi Pay арқылы жарна</span><span data-lang-content="ru">Взнос через Kaspi Pay</span></span>
+        <span class="hero-badge"><span class="dot"></span><span data-lang-content="kz">Деректер ҚР аумағында</span><span data-lang-content="ru">Данные хранятся в РК</span></span>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#join" class="btn btn-primary">
+          <span data-lang-content="kz">Қауымдастыққа қосылу</span><span data-lang-content="ru">Вступить в сообщество</span>
+        </a>
+        <a href="#membership" class="btn btn-outline">
+          <span data-lang-content="kz">Мүшелік деңгейлері</span><span data-lang-content="ru">Уровни членства</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-media reveal">
+      <div class="hero-media-frame">
+        <img src="assets/img/event-gala-speaker.jpg" alt="Ақ Босаға мүшелерінің салтанатты кездесуі" loading="eager" />
+        <div class="hero-media-caption">
+          <strong><span data-lang-content="kz">Жыл сайынғы форум</span><span data-lang-content="ru">Ежегодный форум</span></strong>
+          <span data-lang-content="kz">Республика бойынша әйел-көшбасшылар бір алаңда</span>
+          <span data-lang-content="ru">Женщины-лидеры со всей республики на одной площадке</span>
+        </div>
+      </div>
+      <div class="hero-float-card">
+        <span class="num">6</span>
+        <span>
+          <span data-lang-content="kz">мүшелік деңгейі — әр адымға лайық</span>
+          <span data-lang-content="ru">уровней членства — для каждого шага</span>
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ STATS ============================ -->
+<section class="stats-bar">
+  <div class="container stats-grid">
+    <div class="reveal"><div class="stat-num">6</div><div class="stat-label"><span data-lang-content="kz">мүшелік деңгейі</span><span data-lang-content="ru">уровней членства</span></div></div>
+    <div class="reveal"><div class="stat-num">12+</div><div class="stat-label"><span data-lang-content="kz">қауымдастық модулі</span><span data-lang-content="ru">модулей сообщества</span></div></div>
+    <div class="reveal"><div class="stat-num">17</div><div class="stat-label"><span data-lang-content="kz">өңірлік бағыт жоспары</span><span data-lang-content="ru">региональных направлений</span></div></div>
+    <div class="reveal"><div class="stat-num">24/7</div><div class="stat-label"><span data-lang-content="kz">онлайн қолжетімділік</span><span data-lang-content="ru">доступ онлайн</span></div></div>
+  </div>
+</section>
+
+<!-- ============================ ABOUT / PILLARS ============================ -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow" style="justify-content:center"><span data-lang-content="kz">Неліктен Ақ Босаға</span><span data-lang-content="ru">Почему Ақ Босаға</span></span>
+      <h2 class="h-display h-lg" style="margin-top:1rem">
+        <span data-lang-content="kz">Бір босаға астында — қауым, даму, мүмкіндік</span>
+        <span data-lang-content="ru">Под одним шаңыраком — сообщество, рост, возможности</span>
+      </h2>
+    </div>
+
+    <div class="pillars-grid">
+      <div class="pillar-card reveal">
+        <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 20v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M22.5 20v-2a4 4 0 0 0-3-3.87"/><path d="M16.5 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3><span data-lang-content="kz">Қауым және ұяшықтар</span><span data-lang-content="ru">Сообщество и «ұяшық»-круги</span></h3>
+        <p><span data-lang-content="kz">Қалаңызда немесе онлайн — өз ұяшығыңды тап, отырысқа қатыс, жақын шеңберде күш ал.</span><span data-lang-content="ru">В своём городе или онлайн — найди свой круг, участвуй во встречах, черпай силу в близком окружении.</span></p>
+      </div>
+      <div class="pillar-card reveal">
+        <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8Z"/></svg></div>
+        <h3><span data-lang-content="kz">Менторлық пен даму</span><span data-lang-content="ru">Наставничество и рост</span></h3>
+        <p><span data-lang-content="kz">Тәжірибелі менторлармен автоматты сәйкестендіру, мақсат қою және прогресті бақылау.</span><span data-lang-content="ru">Автоматический подбор опытных наставниц, постановка целей и отслеживание прогресса.</span></p>
+      </div>
+      <div class="pillar-card reveal">
+        <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+        <h3><span data-lang-content="kz">Бизнес пен мүмкіндіктер</span><span data-lang-content="ru">Бизнес и возможности</span></h3>
+        <p><span data-lang-content="kz">Marketplace, job board, грант пен тендер тақтасы — кәсіпкер мүшелерге арналған B2B желі.</span><span data-lang-content="ru">Marketplace, доска вакансий, гранты и тендеры — B2B-сеть для мүшелер-предпринимателей.</span></p>
+      </div>
+      <div class="pillar-card reveal">
+        <div class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 6v6c0 5 4 9 9 10 5-1 9-5 9-10V6l-9-4Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3><span data-lang-content="kz">Мәртебе мен қауіпсіздік</span><span data-lang-content="ru">Статус и безопасность</span></h3>
+        <p><span data-lang-content="kz">Цифрлық мүшелік куәлігі, дауыс беру құқығы, деректердің ҚР аумағында қорғалуы.</span><span data-lang-content="ru">Цифровое удостоверение члена, право голоса, защита данных на территории РК.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ COMMUNITY MODULES ============================ -->
+<section class="section section-alt" id="community">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow"><span data-lang-content="kz">Қауымдастық мүмкіндіктері</span><span data-lang-content="ru">Возможности сообщества</span></span>
+      <h2 class="h-display h-lg" style="margin-top:1rem">
+        <span data-lang-content="kz">Портал ішінде — қауым өмірінің барлық қыры</span>
+        <span data-lang-content="ru">Внутри портала — вся жизнь сообщества</span>
+      </h2>
+    </div>
+
+    <div class="modules-wrap">
+      <article class="module-card reveal">
+        <img src="assets/img/circle-brainstorm.jpg" alt="Ұяшық отырысы" />
+        <div class="module-tint"></div>
+        <div class="module-body">
+          <span class="module-tag"><span data-lang-content="kz">Ұяшықтар</span><span data-lang-content="ru">Ұяшық-круги</span></span>
+          <h3><span data-lang-content="kz">Босаға ұяшықтары</span><span data-lang-content="ru">Круги «Босаға»</span></h3>
+          <p><span data-lang-content="kz">Қала бойынша карта, отырыс кестесі, чат және материалдар — жергілікті қауымға бір қадам.</span><span data-lang-content="ru">Карта по городу, расписание встреч, чат и материалы — на шаг ближе к местному сообществу.</span></p>
+        </div>
+      </article>
+      <article class="module-card reveal">
+        <img src="assets/img/mentorship-boardroom.jpg" alt="Менторлық сессиясы" />
+        <div class="module-tint"></div>
+        <div class="module-body">
+          <span class="module-tag"><span data-lang-content="kz">Aq Jol Mentorship</span><span data-lang-content="ru">Aq Jol Mentorship</span></span>
+          <h3><span data-lang-content="kz">Менторлық бағдарламасы</span><span data-lang-content="ru">Программа наставничества</span></h3>
+          <p><span data-lang-content="kz">Сала мен мақсат бойынша сәйкестендіру, күнтізбемен сессия жоспарлау, кері байланыс.</span><span data-lang-content="ru">Подбор по сфере и цели, планирование сессий через календарь, обратная связь.</span></p>
+        </div>
+      </article>
+      <article class="module-card reveal">
+        <img src="assets/img/event-speaker-stage.jpg" alt="Іс-шара сахнасы" />
+        <div class="module-tint"></div>
+        <div class="module-body">
+          <span class="module-tag"><span data-lang-content="kz">Events</span><span data-lang-content="ru">Events</span></span>
+          <h3><span data-lang-content="kz">Іс-шаралар каталогы</span><span data-lang-content="ru">Каталог мероприятий</span></h3>
+          <p><span data-lang-content="kz">Форум, воркшоп, вебинар — QR-билет, толу лимиті, жазба архиві бір жерде.</span><span data-lang-content="ru">Форумы, воркшопы, вебинары — QR-билет, лимит мест и архив записей в одном месте.</span></p>
+        </div>
+      </article>
+      <article class="module-card reveal">
+        <img src="assets/img/workshop-meeting.jpg" alt="Академия сабағы" />
+        <div class="module-tint"></div>
+        <div class="module-body">
+          <span class="module-tag"><span data-lang-content="kz">LMS</span><span data-lang-content="ru">LMS</span></span>
+          <h3><span data-lang-content="kz">Ақ Босаға академиясы</span><span data-lang-content="ru">Академия Ақ Босаға</span></h3>
+          <p><span data-lang-content="kz">Ақылы/тегін курстар, прогресс тректеу, сертификат генерациясы.</span><span data-lang-content="ru">Платные и бесплатные курсы, отслеживание прогресса, генерация сертификатов.</span></p>
+        </div>
+      </article>
+      <article class="module-card reveal">
+        <img src="assets/img/board-presentation.jpg" alt="Бизнес каталог кездесуі" />
+        <div class="module-tint"></div>
+        <div class="module-body">
+          <span class="module-tag"><span data-lang-content="kz">Marketplace</span><span data-lang-content="ru">Marketplace</span></span>
+          <h3><span data-lang-content="kz">Бизнес-каталог</span><span data-lang-content="ru">Бизнес-каталог</span></h3>
+          <p><span data-lang-content="kz">Кәсіпкер мүшелердің бизнес-профилі, B2B желі, тендер мен грант тақтасы.</span><span data-lang-content="ru">Бизнес-профили мүшелер-предпринимателей, B2B-сеть, доска тендеров и грантов.</span></p>
+        </div>
+      </article>
+      <article class="module-card reveal">
+        <img src="assets/img/founder-mentor-session.jpg" alt="Демеу қоры кездесуі" />
+        <div class="module-tint"></div>
+        <div class="module-body">
+          <span class="module-tag"><span data-lang-content="kz">Демеу қоры</span><span data-lang-content="ru">Фонд поддержки</span></span>
+          <h3><span data-lang-content="kz">Донат және демеушілік</span><span data-lang-content="ru">Донаты и спонсорство</span></h3>
+          <p><span data-lang-content="kz">Атаулы жобалар, прогресс-бар, толық есеп ашықтығы — Kaspi және карта арқылы.</span><span data-lang-content="ru">Именные проекты, прогресс-бар, полная прозрачность отчётности — через Kaspi и карту.</span></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ MEMBERSHIP ============================ -->
+<section class="section" id="membership">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow" style="justify-content:center"><span data-lang-content="kz">Мүшелік деңгейлері</span><span data-lang-content="ru">Уровни членства</span></span>
+      <h2 class="h-display h-lg" style="margin-top:1rem">
+        <span data-lang-content="kz">Әр адымыңызға лайық мүшелік</span>
+        <span data-lang-content="ru">Членство под каждый ваш шаг</span>
+      </h2>
+      <p class="lede" style="margin-inline:auto;text-align:center">
+        <span data-lang-content="kz">Тегіннен бастап, өсу қарқыныңызға қарай жоғарылатыңыз. Жарна — Kaspi Pay, банк карталары немесе инвойс арқылы.</span>
+        <span data-lang-content="ru">Начните бесплатно и повышайте уровень по мере роста. Взнос — через Kaspi Pay, банковские карты или инвойс.</span>
+      </p>
+    </div>
+
+    <div class="tiers-grid">
+      <div class="tier-card reveal">
+        <span class="tier-badge"><span data-lang-content="kz">Тегін</span><span data-lang-content="ru">Бесплатно</span></span>
+        <h3 class="tier-name">Босаға</h3>
+        <div class="tier-price">0 ₸</div>
+        <ul class="tier-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg><span><span data-lang-content="kz">Негізгі профиль</span><span data-lang-content="ru">Базовый профиль</span></span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg><span><span data-lang-content="kz">Қауым лентасы</span><span data-lang-content="ru">Лента сообщества</span></span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg><span><span data-lang-content="kz">Ашық іс-шаралар</span><span data-lang-content="ru">Открытые мероприятия</span></span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg><span><span data-lang-content="kz">Ньюслеттер</span><span data-lang-content="ru">Рассылка новостей</span></span></li>
+        </ul>
+        <a href="#join" class="btn btn-outline"><span data-lang-content="kz">Тегін бастау</span><span data-lang-content="ru">Начать бесплатно</span></a>
+      </div>
+
+      <div class="tier-card is-featured reveal">
+        <span class="tier-badge"><span data-lang-content="kz">Танымал</span><span data-lang-content="ru">Популярный</span></span>
+        <h3 class="tier-name"><span data-lang-content="kz">Мүше</span><span data-lang-content="ru">Мүше (участница)</span></h3>
+        <div class="tier-price">от 5 000 ₸<span style="font-size:.9rem;opacity:.7">/<span data-lang-content="kz">ай</span><span data-lang-content="ru">мес</span></span></div>
+        <ul class="tier-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg><span data-lang-content="kz">Толық функционал</span><span data-lang-content="ru">Полный функционал</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg><span data-lang-content="kz">Менторлық пен дауыс беру</span><span data-lang-content="ru">Наставничество и голосование</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg><span data-lang-content="kz">Цифрлық мүшелік куәлігі</span><span data-lang-content="ru">Цифровое удостоверение</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg><span data-lang-content="kz">Жеңілдіктер мен промокод</span><span data-lang-content="ru">Скидки и промокоды</span></li>
+        </ul>
+        <a href="#join" class="btn btn-gold"><span data-lang-content="kz">Мүше болу</span><span data-lang-content="ru">Стать участницей</span></a>
+      </div>
+
+      <div class="tier-card reveal">
+        <span class="tier-badge"><span data-lang-content="kz">Бизнес</span><span data-lang-content="ru">Бизнес</span></span>
+        <h3 class="tier-name"><span data-lang-content="kz">Кәсіпкер мүше</span><span data-lang-content="ru">Мүше-предприниматель</span></h3>
+        <div class="tier-price">от 15 000 ₸<span style="font-size:.9rem;opacity:.7">/<span data-lang-content="kz">ай</span><span data-lang-content="ru">мес</span></span></div>
+        <ul class="tier-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg><span data-lang-content="kz">Бизнес-профиль</span><span data-lang-content="ru">Бизнес-профиль</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg><span data-lang-content="kz">Marketplace орналастыру</span><span data-lang-content="ru">Размещение в Marketplace</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg><span data-lang-content="kz">B2B желісіне қолжетімділік</span><span data-lang-content="ru">Доступ к B2B-сети</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg><span data-lang-content="kz">Тендер/грант тақтасы</span><span data-lang-content="ru">Доска тендеров и грантов</span></li>
+        </ul>
+        <a href="#join" class="btn btn-outline"><span data-lang-content="kz">Бизнеспен қосылу</span><span data-lang-content="ru">Подключить бизнес</span></a>
+      </div>
+
+      <div class="tier-card reveal">
+        <span class="tier-badge"><span data-lang-content="kz">Premium</span><span data-lang-content="ru">Premium</span></span>
+        <h3 class="tier-name"><span data-lang-content="kz">Клуб мүшесі</span><span data-lang-content="ru">Клубное членство</span></h3>
+        <div class="tier-price">от 40 000 ₸<span style="font-size:.9rem;opacity:.7">/<span data-lang-content="kz">ай</span><span data-lang-content="ru">мес</span></span></div>
+        <ul class="tier-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg><span data-lang-content="kz">Жабық клуб контенті</span><span data-lang-content="ru">Закрытый клубный контент</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg><span data-lang-content="kz">VIP іс-шаралар</span><span data-lang-content="ru">VIP-мероприятия</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg><span data-lang-content="kz">Дербес кеңесші қолдауы</span><span data-lang-content="ru">Персональная поддержка</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg><span data-lang-content="kz">Барлық деңгей артықшылығы</span><span data-lang-content="ru">Все привилегии предыдущих уровней</span></li>
+        </ul>
+        <a href="#join" class="btn btn-outline"><span data-lang-content="kz">Клубқа өтініш беру</span><span data-lang-content="ru">Подать заявку в клуб</span></a>
+      </div>
+    </div>
+
+    <p style="text-align:center;margin-top:var(--space-6);color:var(--ink-500);font-size:.9rem" class="reveal">
+      <span data-lang-content="kz">Корпоративтік және Өмірлік мүшелік — жеке сұрау бойынша, Байланыс бөлімі арқылы.</span>
+      <span data-lang-content="ru">Корпоративное и пожизненное членство — по индивидуальному запросу, через раздел «Контакты».</span>
+    </p>
+  </div>
+</section>
+
+<!-- ============================ STEPS ============================ -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow" style="justify-content:center"><span data-lang-content="kz">Қалай қосылу керек</span><span data-lang-content="ru">Как присоединиться</span></span>
+      <h2 class="h-display h-lg" style="margin-top:1rem">
+        <span data-lang-content="kz">Төрт қадам — толыққанды мүшелікке дейін</span>
+        <span data-lang-content="ru">Четыре шага до полноценного членства</span>
+      </h2>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card reveal">
+        <h3><span data-lang-content="kz">Тіркелу</span><span data-lang-content="ru">Регистрация</span></h3>
+        <p><span data-lang-content="kz">Телефон немесе email арқылы 60 секундта тіркеліңіз.</span><span data-lang-content="ru">Регистрация по телефону или email за 60 секунд.</span></p>
+      </div>
+      <div class="step-card reveal">
+        <h3><span data-lang-content="kz">Мақұлдау</span><span data-lang-content="ru">Одобрение</span></h3>
+        <p><span data-lang-content="kz">Басқарма өтінішіңізді қарап, мүшелікті растайды.</span><span data-lang-content="ru">Правление рассматривает заявку и подтверждает членство.</span></p>
+      </div>
+      <div class="step-card reveal">
+        <h3><span data-lang-content="kz">Жарна</span><span data-lang-content="ru">Взнос</span></h3>
+        <p><span data-lang-content="kz">Kaspi Pay немесе картамен ыңғайлы деңгейді таңдап төлеңіз.</span><span data-lang-content="ru">Оплатите удобный уровень через Kaspi Pay или карту.</span></p>
+      </div>
+      <div class="step-card reveal">
+        <h3><span data-lang-content="kz">Куәлік</span><span data-lang-content="ru">Удостоверение</span></h3>
+        <p><span data-lang-content="kz">Цифрлық мүшелік куәлігі мен QR кодыңызды алыңыз.</span><span data-lang-content="ru">Получите цифровое удостоверение и QR-код.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ TESTIMONIALS ============================ -->
+<section class="section" id="testimonials">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow" style="justify-content:center"><span data-lang-content="kz">Мүшелер пікірі</span><span data-lang-content="ru">Отзывы участниц</span></span>
+      <h2 class="h-display h-lg" style="margin-top:1rem">
+        <span data-lang-content="kz">Ақ Босаға дауысымен сөйлейді</span>
+        <span data-lang-content="ru">Ақ Босаға говорит их голосами</span>
+      </h2>
+    </div>
+
+    <div data-tab-group>
+      <div class="carousel-tabs" role="tablist">
+        <button type="button" class="carousel-tab is-active" data-tab-target="written" role="tab" aria-selected="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20h4L19 9l-4-4L4 16v4Z"/><path d="m13.5 6.5 4 4"/></svg>
+          <span data-lang-content="kz">Жазбаша</span><span data-lang-content="ru">Письменные</span>
+        </button>
+        <button type="button" class="carousel-tab" data-tab-target="video" role="tab" aria-selected="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m10 8 5 4-5 4V8Z"/><rect x="2.5" y="4.5" width="19" height="15" rx="3"/></svg>
+          <span data-lang-content="kz">Видео</span><span data-lang-content="ru">Видео</span>
+        </button>
+        <button type="button" class="carousel-tab" data-tab-target="audio" role="tab" aria-selected="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19v3"/><path d="M8 22h8"/><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/></svg>
+          <span data-lang-content="kz">Аудио</span><span data-lang-content="ru">Аудио</span>
+        </button>
+      </div>
+
+      <div class="carousel-panels">
+
+        <!-- WRITTEN -->
+        <div class="carousel-panel is-active" data-tab-panel="written">
+          <div class="carousel" data-autoplay="4200">
+            <div class="carousel-viewport">
+              <div class="carousel-track">
+
+                <article class="t-card">
+                  <span class="t-quote-mark">“</span>
+                  <p class="t-text">
+                    <span data-lang-content="kz">Ұяшыққа қосылғаннан кейін бизнесіме деген көзқарасым мүлдем өзгерді. Апта сайынғы отырыстар — менің ең күшті ресурсым.</span>
+                    <span data-lang-content="ru">После вступления в свой круг мой взгляд на бизнес полностью изменился. Еженедельные встречи — мой главный ресурс.</span>
+                  </p>
+                  <div class="t-person">
+                    <img class="t-avatar" src="assets/img/founder-mentor-session.jpg" alt="Мүшенің суреті" />
+                    <div>
+                      <div class="t-name">Айгерім Нұрланова</div>
+                      <div class="t-role"><span data-lang-content="kz">Ұяшық жетекшісі, Алматы</span><span data-lang-content="ru">Лидер круга, Алматы</span></div>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="t-card">
+                  <span class="t-quote-mark">“</span>
+                  <p class="t-text">
+                    <span data-lang-content="kz">Менторлық бағдарламасы арқылы табылған кеңесшім бизнесімді жаңа нарыққа шығаруға көмектесті.</span>
+                    <span data-lang-content="ru">Наставница, которую я нашла через программу менторства, помогла вывести мой бизнес на новый рынок.</span>
+                  </p>
+                  <div class="t-person">
+                    <img class="t-avatar" src="assets/img/board-presentation.jpg" alt="Мүшенің суреті" />
+                    <div>
+                      <div class="t-name">Динара Серікова</div>
+                      <div class="t-role"><span data-lang-content="kz">Кәсіпкер мүше, Астана</span><span data-lang-content="ru">Мүше-предприниматель, Астана</span></div>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="t-card">
+                  <span class="t-quote-mark">“</span>
+                  <p class="t-text">
+                    <span data-lang-content="kz">Академиядағы курстар мен сертификатым енді резюмемде де, портфолиомда да көрінеді.</span>
+                    <span data-lang-content="ru">Курсы академии и сертификат теперь есть и в моём резюме, и в портфолио.</span>
+                  </p>
+                  <div class="t-person">
+                    <img class="t-avatar" src="assets/img/community-roundtable.jpg" alt="Мүшенің суреті" />
+                    <div>
+                      <div class="t-name">Мадина Ахметова</div>
+                      <div class="t-role"><span data-lang-content="kz">Академия түлегі, Шымкент</span><span data-lang-content="ru">Выпускница Академии, Шымкент</span></div>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="t-card">
+                  <span class="t-quote-mark">“</span>
+                  <p class="t-text">
+                    <span data-lang-content="kz">Цифрлық куәлігім арқылы іс-шараларда QR тексеруден бірден өтемін — уақыт үнемдейді.</span>
+                    <span data-lang-content="ru">С цифровым удостоверением я мгновенно прохожу QR-проверку на мероприятиях — экономит время.</span>
+                  </p>
+                  <div class="t-person">
+                    <img class="t-avatar" src="assets/img/event-auditorium.jpg" alt="Мүшенің суреті" />
+                    <div>
+                      <div class="t-name">Салтанат Ерланқызы</div>
+                      <div class="t-role"><span data-lang-content="kz">Клуб мүшесі, Қарағанды</span><span data-lang-content="ru">Клубный член, Караганда</span></div>
+                    </div>
+                  </div>
+                </article>
+
+              </div>
+            </div>
+            <div class="carousel-nav">
+              <div class="carousel-dots"></div>
+              <div class="carousel-arrows">
+                <button type="button" class="icon-btn" data-action="prev" data-i18n-attr="prevSlide" aria-label="Алдыңғы"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+                <button type="button" class="icon-btn" data-action="next" data-i18n-attr="nextSlide" aria-label="Келесі"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- VIDEO -->
+        <div class="carousel-panel" data-tab-panel="video">
+          <div class="carousel" data-autoplay="5000">
+            <div class="carousel-viewport">
+              <div class="carousel-track">
+
+                <article class="t-card t-video">
+                  <div class="t-video-media">
+                    <img src="assets/img/event-speaker-stage.jpg" alt="Видео пікір" />
+                    <button type="button" class="t-play-btn" data-i18n-attr="playVideo" aria-label="Видеоны ойнату">
+                      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7Z"/></svg>
+                    </button>
+                    <div class="t-video-caption">
+                      <div class="t-name">Гүлнар Тәжібай</div>
+                      <div class="t-role"><span data-lang-content="kz">Ментор, Астана</span><span data-lang-content="ru">Наставница, Астана</span></div>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="t-card t-video">
+                  <div class="t-video-media">
+                    <img src="assets/img/event-auditorium.jpg" alt="Видео пікір" />
+                    <button type="button" class="t-play-btn" data-i18n-attr="playVideo" aria-label="Видеоны ойнату">
+                      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7Z"/></svg>
+                    </button>
+                    <div class="t-video-caption">
+                      <div class="t-name">Жанна Оспанова</div>
+                      <div class="t-role"><span data-lang-content="kz">Өңірлік координатор, Ақтөбе</span><span data-lang-content="ru">Региональный координатор, Актобе</span></div>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="t-card t-video">
+                  <div class="t-video-media">
+                    <img src="assets/img/community-roundtable.jpg" alt="Видео пікір" />
+                    <button type="button" class="t-play-btn" data-i18n-attr="playVideo" aria-label="Видеоны ойнату">
+                      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7Z"/></svg>
+                    </button>
+                    <div class="t-video-caption">
+                      <div class="t-name">Ләззат Қайратқызы</div>
+                      <div class="t-role"><span data-lang-content="kz">Кәсіпкер мүше, Түркістан</span><span data-lang-content="ru">Мүше-предприниматель, Туркестан</span></div>
+                    </div>
+                  </div>
+                </article>
+
+              </div>
+            </div>
+            <div class="carousel-nav">
+              <div class="carousel-dots"></div>
+              <div class="carousel-arrows">
+                <button type="button" class="icon-btn" data-action="prev" data-i18n-attr="prevSlide" aria-label="Алдыңғы"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+                <button type="button" class="icon-btn" data-action="next" data-i18n-attr="nextSlide" aria-label="Келесі"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- AUDIO -->
+        <div class="carousel-panel" data-tab-panel="audio">
+          <div class="carousel" data-autoplay="4600">
+            <div class="carousel-viewport">
+              <div class="carousel-track">
+
+                <article class="t-card">
+                  <div class="t-audio-player">
+                    <button type="button" class="t-audio-play" data-i18n-attr="playAudio" aria-label="Аудионы ойнату"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7Z"/></svg></button>
+                    <div class="t-waveform" aria-hidden="true">
+                      <span style="height:40%"></span><span style="height:70%"></span><span style="height:30%"></span><span style="height:90%"></span><span style="height:50%"></span><span style="height:65%"></span><span style="height:35%"></span><span style="height:80%"></span><span style="height:45%"></span><span style="height:60%"></span><span style="height:30%"></span><span style="height:75%"></span>
+                    </div>
+                    <span class="t-audio-time">1:24</span>
+                  </div>
+                  <p class="t-text" style="margin-top:.25rem">
+                    <span data-lang-content="kz">«Донат қорына қатысу арқылы мен де бір жобаға атымды қалдыра алдым.»</span>
+                    <span data-lang-content="ru">«Через фонд поддержки я тоже смогла оставить своё имя в одном из проектов.»</span>
+                  </p>
+                  <div class="t-person">
+                    <div>
+                      <div class="t-name">Толқын Бекова</div>
+                      <div class="t-role"><span data-lang-content="kz">Мүше, Павлодар</span><span data-lang-content="ru">Участница, Павлодар</span></div>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="t-card">
+                  <div class="t-audio-player">
+                    <button type="button" class="t-audio-play" data-i18n-attr="playAudio" aria-label="Аудионы ойнату"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7Z"/></svg></button>
+                    <div class="t-waveform" aria-hidden="true">
+                      <span style="height:55%"></span><span style="height:35%"></span><span style="height:85%"></span><span style="height:45%"></span><span style="height:65%"></span><span style="height:30%"></span><span style="height:70%"></span><span style="height:50%"></span><span style="height:90%"></span><span style="height:40%"></span><span style="height:60%"></span><span style="height:35%"></span>
+                    </div>
+                    <span class="t-audio-time">0:58</span>
+                  </div>
+                  <p class="t-text" style="margin-top:.25rem">
+                    <span data-lang-content="kz">«Job board арқылы командама екі маман таптым — бәрі порталдың ішінде болды.»</span>
+                    <span data-lang-content="ru">«Через job board я нашла двух специалистов в команду — всё произошло внутри портала.»</span>
+                  </p>
+                  <div class="t-person">
+                    <div>
+                      <div class="t-name">Әсел Жұмабекова</div>
+                      <div class="t-role"><span data-lang-content="kz">Кәсіпкер мүше, Атырау</span><span data-lang-content="ru">Мүше-предприниматель, Атырау</span></div>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="t-card">
+                  <div class="t-audio-player">
+                    <button type="button" class="t-audio-play" data-i18n-attr="playAudio" aria-label="Аудионы ойнату"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7Z"/></svg></button>
+                    <div class="t-waveform" aria-hidden="true">
+                      <span style="height:45%"></span><span style="height:75%"></span><span style="height:40%"></span><span style="height:60%"></span><span style="height:85%"></span><span style="height:35%"></span><span style="height:55%"></span><span style="height:70%"></span><span style="height:30%"></span><span style="height:65%"></span><span style="height:45%"></span><span style="height:80%"></span>
+                    </div>
+                    <span class="t-audio-time">1:42</span>
+                  </div>
+                  <p class="t-text" style="margin-top:.25rem">
+                    <span data-lang-content="kz">«Клуб мүшелігі мені республикалық форумда сөз сөйлеуге дейін жеткізді.»</span>
+                    <span data-lang-content="ru">«Клубное членство привело меня к выступлению на республиканском форуме.»</span>
+                  </p>
+                  <div class="t-person">
+                    <div>
+                      <div class="t-name">Райхан Мұқанова</div>
+                      <div class="t-role"><span data-lang-content="kz">Клуб мүшесі, Орал</span><span data-lang-content="ru">Клубный член, Уральск</span></div>
+                    </div>
+                  </div>
+                </article>
+
+              </div>
+            </div>
+            <div class="carousel-nav">
+              <div class="carousel-dots"></div>
+              <div class="carousel-arrows">
+                <button type="button" class="icon-btn" data-action="prev" data-i18n-attr="prevSlide" aria-label="Алдыңғы"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+                <button type="button" class="icon-btn" data-action="next" data-i18n-attr="nextSlide" aria-label="Келесі"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ GALLERY ============================ -->
+<section class="section section-alt" id="gallery">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow"><span data-lang-content="kz">Галерея</span><span data-lang-content="ru">Галерея</span></span>
+      <h2 class="h-display h-lg" style="margin-top:1rem">
+        <span data-lang-content="kz">Қауымның өмірінен көріністер</span>
+        <span data-lang-content="ru">Кадры из жизни сообщества</span>
+      </h2>
+    </div>
+
+    <div class="carousel" data-autoplay="3600">
+      <div class="carousel-viewport">
+        <div class="carousel-track">
+
+          <article class="g-card">
+            <img src="assets/img/event-gala-speaker.jpg" alt="Жыл сайынғы форум" />
+            <div class="module-tint"></div>
+            <div class="g-caption"><span data-lang-content="kz">Жыл сайынғы форум</span><span data-lang-content="ru">Ежегодный форум</span></div>
+          </article>
+          <article class="g-card">
+            <img src="assets/img/community-roundtable.jpg" alt="Қауым отырысы" />
+            <div class="module-tint"></div>
+            <div class="g-caption"><span data-lang-content="kz">Қауым дөңгелек үстелі</span><span data-lang-content="ru">Круглый стол сообщества</span></div>
+          </article>
+          <article class="g-card">
+            <img src="assets/img/mentorship-boardroom.jpg" alt="Менторлық кездесуі" />
+            <div class="module-tint"></div>
+            <div class="g-caption"><span data-lang-content="kz">Менторлық кездесуі</span><span data-lang-content="ru">Встреча наставниц</span></div>
+          </article>
+          <article class="g-card">
+            <img src="assets/img/circle-brainstorm.jpg" alt="Ұяшық сессиясы" />
+            <div class="module-tint"></div>
+            <div class="g-caption"><span data-lang-content="kz">Ұяшық жоспарлау сессиясы</span><span data-lang-content="ru">Сессия планирования круга</span></div>
+          </article>
+          <article class="g-card">
+            <img src="assets/img/workshop-meeting.jpg" alt="Академия воркшопы" />
+            <div class="module-tint"></div>
+            <div class="g-caption"><span data-lang-content="kz">Академия воркшопы</span><span data-lang-content="ru">Воркшоп академии</span></div>
+          </article>
+          <article class="g-card">
+            <img src="assets/img/board-presentation.jpg" alt="Бизнес-каталог кездесуі" />
+            <div class="module-tint"></div>
+            <div class="g-caption"><span data-lang-content="kz">Бизнес-каталог кездесуі</span><span data-lang-content="ru">Встреча бизнес-каталога</span></div>
+          </article>
+          <article class="g-card">
+            <img src="assets/img/founder-mentor-session.jpg" alt="Демеу қоры жобасы" />
+            <div class="module-tint"></div>
+            <div class="g-caption"><span data-lang-content="kz">Демеу қоры жобасы</span><span data-lang-content="ru">Проект фонда поддержки</span></div>
+          </article>
+          <article class="g-card">
+            <img src="assets/img/event-auditorium.jpg" alt="Республикалық жиын" />
+            <div class="module-tint"></div>
+            <div class="g-caption"><span data-lang-content="kz">Республикалық жиын</span><span data-lang-content="ru">Республиканское собрание</span></div>
+          </article>
+
+        </div>
+      </div>
+      <div class="carousel-nav">
+        <div class="carousel-dots"></div>
+        <div class="carousel-arrows">
+          <button type="button" class="icon-btn" data-action="prev" data-i18n-attr="prevSlide" aria-label="Алдыңғы"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+          <button type="button" class="icon-btn" data-action="next" data-i18n-attr="nextSlide" aria-label="Келесі"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ FAQ ============================ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow" style="justify-content:center"><span data-lang-content="kz">Сұрақ-жауап</span><span data-lang-content="ru">Вопросы и ответы</span></span>
+      <h2 class="h-display h-lg" style="margin-top:1rem">
+        <span data-lang-content="kz">Жиі қойылатын сұрақтар</span>
+        <span data-lang-content="ru">Часто задаваемые вопросы</span>
+      </h2>
+    </div>
+
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">
+          <span><span data-lang-content="kz">Мүшелікке қалай тіркелемін?</span><span data-lang-content="ru">Как зарегистрироваться в членстве?</span></span>
+          <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <span data-lang-content="kz">Телефон немесе email арқылы тіркеліп, қалаған мүшелік деңгейін таңдайсыз. Өтінішіңізді Басқарма қарап, растайды.</span>
+          <span data-lang-content="ru">Зарегистрируйтесь по телефону или email и выберите желаемый уровень членства. Заявку рассматривает и подтверждает Правление.</span>
+        </div></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">
+          <span><span data-lang-content="kz">Жарнаны қалай төлеймін?</span><span data-lang-content="ru">Как оплатить взнос?</span></span>
+          <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <span data-lang-content="kz">Kaspi Pay, Halyk/Freedom эквайрингі арқылы банк картасымен немесе инвойс негізінде төлей аласыз. Автотөлем мен еске салу қолжетімді.</span>
+          <span data-lang-content="ru">Оплата доступна через Kaspi Pay, банковской картой через эквайринг Halyk/Freedom или по инвойсу. Доступны автоплатёж и напоминания.</span>
+        </div></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">
+          <span><span data-lang-content="kz">Ұяшыққа қалай қосыламын?</span><span data-lang-content="ru">Как присоединиться к «ұяшық»-кругу?</span></span>
+          <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <span data-lang-content="kz">Ұяшық картасынан қалаңыздағы топты тауып, қосылу өтінішін жібересіз. Жетекші растаған соң отырыс кестесі мен чатқа қолжетімділік аласыз.</span>
+          <span data-lang-content="ru">Найдите группу в своём городе на карте кругов и отправьте заявку. После подтверждения лидером вы получите доступ к расписанию и чату.</span>
+        </div></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">
+          <span><span data-lang-content="kz">Менің деректерім қауіпсіз бе?</span><span data-lang-content="ru">Безопасны ли мои данные?</span></span>
+          <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <span data-lang-content="kz">Иә. Деректер ҚР аумағында сақталады, HTTPS/TLS шифрлауы, рөлдік қолжетімділік, audit log және админдерге міндетті 2FA қолданылады.</span>
+          <span data-lang-content="ru">Да. Данные хранятся на территории РК, применяется шифрование HTTPS/TLS, ролевой доступ, audit log и обязательная 2FA для админов.</span>
+        </div></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">
+          <span><span data-lang-content="kz">Цифрлық куәлікті қашан аламын?</span><span data-lang-content="ru">Когда я получу цифровое удостоверение?</span></span>
+          <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <span data-lang-content="kz">Жарна расталған соң QR кодты қамтитын цифрлық куәлік автоматты түрде профиліңізде пайда болады.</span>
+          <span data-lang-content="ru">После подтверждения взноса цифровое удостоверение с QR-кодом автоматически появится в вашем профиле.</span>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ FINAL CTA / FORM ============================ -->
+<section class="section" id="join">
+  <div class="container">
+    <div class="final-cta reveal">
+      <div>
+        <span class="eyebrow" style="color:var(--gold-400)"><span data-lang-content="kz">Дайынсыз ба?</span><span data-lang-content="ru">Готовы?</span></span>
+        <h2 class="h-display h-lg" style="color:var(--cream-100);margin-top:1rem">
+          <span data-lang-content="kz">Ақ Босаға шаңырағына бүгін қосылыңыз</span>
+          <span data-lang-content="ru">Присоединяйтесь к Ақ Босаға уже сегодня</span>
+        </h2>
+        <p class="lede" style="color:rgba(251,244,233,.82);margin-top:1rem">
+          <span data-lang-content="kz">Формасын толтырыңыз — команда сізбен WhatsApp арқылы жедел байланысады.</span>
+          <span data-lang-content="ru">Заполните форму — команда свяжется с вами через WhatsApp в кратчайшие сроки.</span>
+        </p>
+        <div class="hero-badges" style="margin-top:1.75rem">
+          <span class="hero-badge" style="background:rgba(255,255,255,.1);color:var(--cream-100);border-color:rgba(255,255,255,.25)"><span class="dot"></span>+7 705 190 6085</span>
+        </div>
+      </div>
+
+      <form class="final-cta-form" id="join-form">
+        <div class="form-row">
+          <label for="lf-name"><span data-lang-content="kz">Аты-жөні</span><span data-lang-content="ru">Имя и фамилия</span></label>
+          <input id="lf-name" name="name" type="text" required autocomplete="name" />
+        </div>
+        <div class="form-row">
+          <label for="lf-phone"><span data-lang-content="kz">Телефон</span><span data-lang-content="ru">Телефон</span></label>
+          <input id="lf-phone" name="phone" type="tel" required autocomplete="tel" placeholder="+7 7__ ___ __ __" />
+        </div>
+        <div class="form-row">
+          <label for="lf-region"><span data-lang-content="kz">Өңір</span><span data-lang-content="ru">Регион</span></label>
+          <input id="lf-region" name="region" type="text" required autocomplete="address-level1" />
+        </div>
+        <div class="form-row">
+          <label for="lf-tier"><span data-lang-content="kz">Мүшелік деңгейі</span><span data-lang-content="ru">Уровень членства</span></label>
+          <select id="lf-tier" name="tier">
+            <option data-lang-content="kz">Босаға (тегін)</option><option data-lang-content="ru">Босаға (бесплатно)</option>
+            <option data-lang-content="kz">Мүше</option><option data-lang-content="ru">Мүше (участница)</option>
+            <option data-lang-content="kz">Кәсіпкер мүше</option><option data-lang-content="ru">Мүше-предприниматель</option>
+            <option data-lang-content="kz">Клуб мүшесі</option><option data-lang-content="ru">Клубное членство</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-gold" style="width:100%">
+          <span data-lang-content="kz">WhatsApp арқылы жіберу</span><span data-lang-content="ru">Отправить через WhatsApp</span>
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <span class="brand-mark">Б</span>
+          <span class="brand-name" style="color:var(--cream-100)">Ақ Босаға</span>
+        </div>
+        <p style="font-size:.9rem;max-width:32ch">
+          <span data-lang-content="kz">Республикалық әйелдер қоғамдық бірлестігінің цифрлық шаңырағы.</span>
+          <span data-lang-content="ru">Цифровой дом республиканского женского общественного объединения.</span>
+        </p>
+        <div class="footer-social">
+          <a href="#" class="icon-btn" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16);color:var(--cream-100)" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+          </a>
+          <a href="#" class="icon-btn" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16);color:var(--cream-100)" aria-label="Telegram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m21 4-19 8.5 6 2 2 6 3-4.5 5 2Z"/><path d="M8.5 14.5 20 4"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4><span data-lang-content="kz">Портал</span><span data-lang-content="ru">Портал</span></h4>
+        <ul>
+          <li><a href="#about"><span data-lang-content="kz">Біз туралы</span><span data-lang-content="ru">О нас</span></a></li>
+          <li><a href="#community"><span data-lang-content="kz">Қауым</span><span data-lang-content="ru">Сообщество</span></a></li>
+          <li><a href="#membership"><span data-lang-content="kz">Мүшелік</span><span data-lang-content="ru">Членство</span></a></li>
+          <li><a href="#gallery"><span data-lang-content="kz">Галерея</span><span data-lang-content="ru">Галерея</span></a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4><span data-lang-content="kz">Қауымдастық</span><span data-lang-content="ru">Сообщество</span></h4>
+        <ul>
+          <li><a href="#testimonials"><span data-lang-content="kz">Пікірлер</span><span data-lang-content="ru">Отзывы</span></a></li>
+          <li><a href="#faq"><span data-lang-content="kz">Сұрақ-жауап</span><span data-lang-content="ru">Вопросы</span></a></li>
+          <li><a href="#join"><span data-lang-content="kz">Қосылу</span><span data-lang-content="ru">Вступить</span></a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4><span data-lang-content="kz">Байланыс</span><span data-lang-content="ru">Контакты</span></h4>
+        <ul>
+          <li>+7 705 190 6085</li>
+          <li>info@aqbosaga.kz</li>
+          <li><span data-lang-content="kz">Астана қ., Қазақстан</span><span data-lang-content="ru">г. Астана, Казахстан</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> Ақ Босаға. <span data-lang-content="kz">Барлық құқықтар қорғалған.</span><span data-lang-content="ru">Все права защищены.</span></span>
+      <span><span data-lang-content="kz">ҚР Дербес деректерді қорғау заңына сәйкес</span><span data-lang-content="ru">В соответствии с законом РК о защите персональных данных</span></span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================ FLOATING WHATSAPP ============================ -->
+<a
+  href="https://wa.me/77051906085"
+  data-wa-base="https://wa.me/77051906085"
+  class="wa-float wa-link"
+  target="_blank"
+  rel="noopener"
+  data-i18n-attr="waButton"
+  aria-label="WhatsApp арқылы жазу"
+>
+  <span class="wa-tooltip">+7 705 190 6085</span>
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.6-.8-1.9-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.2.2-.3.2-.5.1-.3-.1-1.2-.4-2.2-1.4-.8-.7-1.4-1.6-1.5-1.9-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.4 0-.5-.1-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3 4.7 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.6-.7 1.9-1.3.2-.6.2-1.1.2-1.3 0-.1-.2-.2-.4-.3Z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>
+</a>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>
